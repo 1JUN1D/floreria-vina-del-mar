@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DFF Surprise, tu floristería cerca de ti en Viña del Mar. Flores frescas con despacho a domicilio en todos los sectores. Pide por WhatsApp y recibe tus flores hoy.">
+    <meta name="keywords" content="floristería cerca de mí Viña del Mar, florería Viña del Mar, flores cerca de ti, despacho a domicilio, flores hoy">
+    <title>Floristería Cerca de Ti en Viña del Mar | DFF Surprise</title>
+
+    <meta property="og:title" content="Tu Floristería Cerca de Ti en Viña del Mar">
+    <meta property="og:description" content="DFF Surprise, tu floristería cerca de ti en Viña del Mar. Flores frescas con despacho a domicilio en todos los sectores. Pide por WhatsApp y recibe tus flores hoy.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://floreriavinadelmar.dondeseria.com/landing/floristerias-cerca">
+    <meta property="og:image" content="http://floreriavinadelmar.dondeseria.com/assets/logo.webp">
+    <link rel="canonical" href="http://floreriavinadelmar.dondeseria.com/landing/floristerias-cerca">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/catalog.css">
+    <link rel="icon" type="image/png" href="/assets/logo.webp">
+    <style>
+        .landing-intro { padding: 3.5rem 0 1rem; }
+        .landing-intro .container { max-width: 900px; }
+        .landing-intro h2 { font-family:'Playfair Display',serif; font-size:2rem; color:#16121C; margin-bottom:1rem; text-align:center; }
+        .landing-intro p { color:#555; line-height:1.9; margin-bottom:1.1rem; font-size:1.02rem; }
+    </style>
+</head>
+<body data-initial-filter="todos">
+    <div id="navbar-container"></div>
+
+    <section class="catalog-hero">
+        <div class="container">
+            <h1>Tu Floristería Cerca de Ti en Viña del Mar</h1>
+            <p>Una floristería local, cercana y confiable, lista para acompañarte en cada ocasión con flores frescas y atención personalizada.</p>
+        </div>
+    </section>
+
+    <section class="landing-intro">
+        <div class="container">
+            <h2>Cerca, Siempre</h2>
+            <p>Estés en Reñaca, Recreo, el centro o cualquier sector de Viña del Mar, DFF Surprise está a un mensaje de distancia. Somos una floristería local que conoce la ciudad y entrega con rapidez y cariño.</p>
+            <p>Sin vueltas ni complicaciones: nos escribes por WhatsApp, eliges tu arreglo y nosotros lo llevamos hasta donde lo necesites, muchas veces el mismo día.</p>
+        </div>
+    </section>
+
+    <section class="catalog-filters">
+        <div class="container">
+            <div class="catalog-search">
+                <input type="search" id="product-search" placeholder="Buscar por nombre o código (ej. rosas o 014)" aria-label="Buscar producto por nombre o código">
+            </div>
+            <div class="filters-container">
+                <span class="filter-label">Filtrar por:</span>
+                <button class="filter-btn active" data-filter="todos">Todos los Productos</button>
+                <button class="filter-btn" data-filter="girasoles">Girasoles</button>
+                <button class="filter-btn" data-filter="rosas-rojas">Rosas Rojas</button>
+                <button class="filter-btn" data-filter="rosas-rosadas">Rosas Rosadas</button>
+                <button class="filter-btn" data-filter="tulipanes">Tulipanes</button>
+                <button class="filter-btn" data-filter="chocolates">Flores y Chocolates</button>
+                <button class="filter-btn" data-filter="cajas">Cajas y Cofres</button>
+                <button class="filter-btn" data-filter="mix">Ramos Mix</button>
+                <button class="filter-btn" data-filter="precio-bajo">Menos de $45.000</button>
+                <button class="filter-btn" data-filter="precio-medio">$45.000 - $90.000</button>
+                <button class="filter-btn" data-filter="precio-alto">Más de $90.000</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="results-counter">
+        <div class="container">
+            Mostrando <strong id="results-count">46</strong> productos
+        </div>
+    </div>
+
+    <section class="catalog-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid"></div>
+            <div class="empty-state" id="empty-state">
+                <h3>No se encontraron productos</h3>
+                <p>Prueba con un filtro diferente para descubrir más alternativas</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">&times;</button>
+            <img src="" alt="" class="lightbox-image" id="lightbox-image">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-price"></p>
+            </div>
+        </div>
+    </div>
+
+    <button class="scroll-top" id="scroll-top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <div id="service-areas-container"></div>
+    <div id="contact-info-container"></div>
+    <div id="footer-container"></div>
+    <div id="whatsapp-button-container"></div>
+
+    <script src="/js/landing-catalog.js"></script>
+</body>
+</html>
