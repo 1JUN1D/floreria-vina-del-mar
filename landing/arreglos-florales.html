@@ -14,6 +14,42 @@
     <meta property="og:image" content="http://floreriavinadelmar.dondeseria.com/assets/logo.webp">
     <link rel="canonical" href="http://floreriavinadelmar.dondeseria.com/landing/arreglos-florales">
 
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17698830352"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17698830352');
+</script>
+<!-- Event snippet for conversion -->
+<script>
+  function gtag_report_conversion(url) {
+    var callback = function () {
+      if (typeof(url) != 'undefined') { window.location = url; }
+    };
+    gtag('event', 'conversion', {
+        'send_to': 'AW-17698830352/7lwcCNXr284cEJDwuvdB',
+        'value': 1.0,
+        'currency': 'CLP',
+        'event_callback': callback
+    });
+    return false;
+  }
+  // Dispara la conversión en cualquier clic a WhatsApp de la landing
+  // (tarjetas de producto, navbar, botón flotante y sección de contacto)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+    if (a) {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-17698830352/7lwcCNXr284cEJDwuvdB',
+        'value': 1.0,
+        'currency': 'CLP'
+      });
+    }
+  });
+</script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
