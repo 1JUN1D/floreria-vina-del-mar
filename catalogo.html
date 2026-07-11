@@ -124,7 +124,7 @@
 const products = [
     {
         id: 1,
-        name: "Rosas Rojas y Tulipanes",
+        name: "Rosas y Tulipanes",
         price: 40000,
         image: "assets/foto1.webp",
         description: "Encantador ramo que combina rosas rojas y tulipanes rosados entre gypsophila, en envoltura color crema con lazo. Un detalle romántico y delicado para sorprender.",
@@ -132,15 +132,15 @@ const products = [
     },
     {
         id: 2,
-        name: "Gerberas Amarillas y Rosas",
+        name: "Girasoles y Rosas",
         price: 22500,
         image: "assets/foto2.webp",
-        description: "Alegre ramo de gerberas amarillas y rosas rojas rodeadas de gypsophila, en envoltura negra con filo dorado. Color y frescura para iluminar el día.",
-        categories: ["mix", "precio-bajo"]
+        description: "Alegre ramo de girasoles y rosas rojas rodeados de una nube de gypsophila, en envoltura negra con filo dorado. Color y frescura para iluminar el día.",
+        categories: ["girasoles", "rosas-rojas", "precio-bajo"]
     },
     {
         id: 3,
-        name: "Tulipanes Rosados",
+        name: "Tulipanes",
         price: 30000,
         image: "assets/foto3.webp",
         description: "Ramo de tulipanes rosados con follaje fresco, en suave envoltura rosada. Elegancia y ternura en una de las flores más queridas de la temporada.",
@@ -148,18 +148,18 @@ const products = [
     },
     {
         id: 4,
-        name: "Rosas Rojas y Ferrero Rocher",
+        name: "12 Rosas, Gypsophila y Ferrero",
         price: 60000,
         image: "assets/foto4.webp",
-        description: "Media docena de rosas rojas con gypsophila en envoltura negra y dorada, acompañadas de una caja de chocolates Ferrero Rocher. El clásico romántico infalible.",
+        description: "Doce rosas rojas con gypsophila en envoltura negra y dorada, acompañadas de una caja de chocolates Ferrero Rocher. El clásico romántico infalible.",
         categories: ["rosas-rojas", "chocolates", "precio-medio"]
     },
     {
         id: 5,
-        name: "Ramo Mix de Lirios y Gerberas",
+        name: "Flores de Temporada",
         price: 25000,
         image: "assets/foto5.webp",
-        description: "Colorida mezcla de lirios, claveles, gerberas y astromelias en tonos rosa y fucsia, con envoltura suave. Una explosión de frescura para cualquier ocasión.",
+        description: "Colorida selección de flores de temporada con lirios, claveles, gerberas y astromelias en tonos rosa y fucsia. Frescura del día para cualquier ocasión.",
         categories: ["mix", "precio-bajo"]
     },
     {
@@ -172,42 +172,42 @@ const products = [
     },
     {
         id: 7,
-        name: "Rosas Rosadas y Pompones",
+        name: "Rosas Pink y Maules",
         price: 60000,
         image: "assets/foto7.webp",
-        description: "Tierno ramo redondo de rosas rosadas y pompones blancos, con envoltura rosa y detalle de perlas. Delicadeza y romanticismo en cada detalle.",
-        categories: ["rosas-rosadas", "precio-medio"]
+        description: "Tierno ramo redondo de rosas pink y maules blancos, con envoltura rosada y detalle de perlas. Delicadeza y romanticismo en cada detalle.",
+        categories: ["rosas-rosadas", "mix", "precio-medio"]
     },
     {
         id: 8,
-        name: "Ramo Mix Primaveral",
+        name: "Mix de Flores",
         price: 60000,
         image: "assets/foto8.webp",
-        description: "Vibrante ramo con rosas, girasoles, gerberas y flores de temporada en múltiples colores, con envoltura blanca y dorada. Alegría pura en una composición generosa.",
+        description: "Vibrante mezcla de rosas, girasoles, gerberas y flores de temporada en múltiples colores, con envoltura blanca y dorada. Alegría pura en una composición generosa.",
         categories: ["mix", "girasoles", "precio-medio"]
     },
     {
         id: 9,
-        name: "Rosas y Claveles en Tonos Rosa",
+        name: "Ramo Pink",
         price: 58750,
         image: "assets/foto9.webp",
-        description: "Suave ramo de rosas y claveles en tonos rosa y crema, con envoltura rosada y tarjeta. Una combinación romántica y elegante para expresar cariño.",
+        description: "Suave ramo en tonos pink con rosas y claveles, envoltura rosada y tarjeta. Una combinación romántica y elegante para expresar cariño.",
         categories: ["rosas-rosadas", "mix", "precio-medio"]
     },
     {
         id: 10,
-        name: "Girasoles y Margaritas",
+        name: "Girasoles",
         price: 20000,
         image: "assets/foto10.webp",
-        description: "Fresco ramo de girasoles con margaritas blancas, eucalipto y gypsophila. Luz y energía campestre para alegrar cualquier espacio.",
+        description: "Fresco ramo de girasoles con maules blancos, eucalipto y gypsophila. Luz y energía para alegrar cualquier espacio.",
         categories: ["girasoles", "precio-bajo"]
     },
     {
         id: 11,
-        name: "Rosas Rojas con Inicial Personalizada",
+        name: "Rosas y Letra Inicial en Gypsophila",
         price: 81250,
         image: "assets/foto11.webp",
-        description: "Ramo de rosas rojas con una inicial elaborada en gypsophila blanca, en envoltura negra y dorada. Un detalle personalizado y muy especial para sorprender.",
+        description: "Ramo de rosas rojas con la letra inicial elaborada en gypsophila blanca, en envoltura negra y dorada. Un detalle personalizado y muy especial para sorprender.",
         categories: ["rosas-rojas", "precio-medio"]
     },
     {
@@ -215,12 +215,12 @@ const products = [
         name: "Girasoles, Rosas y Gerberas",
         price: 47500,
         image: "assets/foto12.webp",
-        description: "Radiante ramo de girasoles, rosas rosadas y gerberas con botones amarillos y solidago, en envoltura blanca. Una mezcla llena de color y buena energía.",
+        description: "Radiante ramo de girasoles, rosas pink y gerberas con botones amarillos, en envoltura blanca. Una mezcla llena de color y buena energía.",
         categories: ["girasoles", "rosas-rosadas", "mix", "precio-medio"]
     },
     {
         id: 13,
-        name: "Rosas Rojas y Gypsophila",
+        name: "Rosas y Gypsophila",
         price: 33750,
         image: "assets/foto13.webp",
         description: "Elegante ramo de rosas rojas rodeadas de una nube de gypsophila, en envoltura negra. Romanticismo clásico con una presentación impecable.",
@@ -228,7 +228,7 @@ const products = [
     },
     {
         id: 14,
-        name: "Ramo de Tulipanes Rosados",
+        name: "Tulipanes",
         price: 62500,
         image: "assets/foto14.webp",
         description: "Generoso ramo de tulipanes rosados en envoltura color crema y rosa. La delicadeza y distinción de los tulipanes para un regalo memorable.",
@@ -236,15 +236,15 @@ const products = [
     },
     {
         id: 15,
-        name: "Arreglo de Rosas y Fresas con Chocolate",
+        name: "Corazón de Rosas y Chocolate",
         price: 58750,
         image: "assets/foto15.webp",
-        description: "Exquisito arreglo que combina rosas blancas y rojas con fresas y frutos bañados en chocolate y detalles dorados. Un regalo delicioso y sofisticado para consentir.",
-        categories: ["chocolates", "cajas", "precio-medio"]
+        description: "Exquisito corazón que combina rosas blancas y rojas con frutillas y frutos bañados en chocolate y detalles dorados. Un regalo delicioso y sofisticado para consentir.",
+        categories: ["cajas", "rosas-rojas", "chocolates", "precio-medio"]
     },
     {
         id: 16,
-        name: "Ramo de Girasoles",
+        name: "Girasoles",
         price: 47500,
         image: "assets/foto16.webp",
         description: "Ramo de girasoles frescos con follaje, en envoltura blanca y dorada. Un clásico luminoso que transmite alegría y buenos deseos.",
@@ -252,7 +252,7 @@ const products = [
     },
     {
         id: 17,
-        name: "Rosas y Claveles Pastel",
+        name: "Rosas y Claveles",
         price: 65000,
         image: "assets/foto17.webp",
         description: "Romántico ramo de rosas y claveles en delicados tonos pastel, con envoltura rosada y tarjeta. Suavidad y elegancia para una ocasión especial.",
@@ -260,10 +260,10 @@ const products = [
     },
     {
         id: 18,
-        name: "Corona de Rosas y Fresas con Chocolate",
+        name: "Rosas y Chocolates",
         price: 93750,
         image: "assets/foto18.webp",
-        description: "Imponente arreglo de rosas rojas que enmarcan una cúpula de fresas cubiertas de chocolate. La combinación perfecta entre flores y dulzura para sorprender en grande.",
+        description: "Imponente arreglo de rosas rojas que enmarcan una cúpula de frutillas cubiertas de chocolate. La combinación perfecta entre flores y dulzura para sorprender en grande.",
         categories: ["rosas-rojas", "chocolates", "precio-alto"]
     },
     {
@@ -276,15 +276,15 @@ const products = [
     },
     {
         id: 20,
-        name: "Docena de Rosas Rosadas",
+        name: "Ramo de 12 Rosas Rosado",
         price: 60000,
         image: "assets/foto20.webp",
-        description: "Hermoso ramo de rosas rosadas con gypsophila, en envoltura kraft y rosa con lazo. Ternura y elegancia en un detalle siempre acertado.",
+        description: "Hermoso ramo de doce rosas rosadas con gypsophila, en envoltura kraft y rosa con lazo. Ternura y elegancia en un detalle siempre acertado.",
         categories: ["rosas-rosadas", "precio-medio"]
     },
     {
         id: 21,
-        name: "Rosas Durazno y Eucalipto",
+        name: "Rosas",
         price: 52500,
         image: "assets/foto21.webp",
         description: "Delicado ramo de rosas en tono durazno con eucalipto y gypsophila, en envoltura cálida. Una propuesta natural y elegante para enamorar.",
@@ -292,55 +292,55 @@ const products = [
     },
     {
         id: 22,
-        name: "Ramo San Valentín con Rosas y Fresas",
+        name: "Ramo San Valentín con Rosas y Frutillas",
         price: 47500,
         image: "assets/foto22.webp",
-        description: "Ramo de rosas rojas y astromelias blancas con cinta de 'Feliz San Valentín', acompañado de fresas con chocolate. El regalo perfecto para el día del amor.",
+        description: "Ramo de rosas rojas y astromelias blancas con cinta de 'Feliz San Valentín', acompañado de frutillas con chocolate. El regalo perfecto para el día del amor.",
         categories: ["rosas-rojas", "chocolates", "precio-medio"]
     },
     {
         id: 23,
-        name: "Rosas Rojas y Caja de Regalo",
+        name: "Rosas y Chocolates",
         price: 40000,
         image: "assets/foto23.webp",
-        description: "Estilizado ramo de rosas rojas dispuestas en cascada con gypsophila, en envoltura negra, acompañado de una caja de regalo. Elegancia y romanticismo en un solo detalle.",
-        categories: ["rosas-rojas", "precio-bajo"]
+        description: "Estilizado ramo de rosas rojas dispuestas en cascada con gypsophila, en envoltura negra, acompañado de una caja de chocolates. Elegancia y dulzura en un solo detalle.",
+        categories: ["rosas-rojas", "chocolates", "precio-bajo"]
     },
     {
         id: 24,
-        name: "Rosas Rojas con Rosa de Cristal",
+        name: "Rosas y Gypsophila",
         price: 43750,
         image: "assets/foto24.webp",
-        description: "Ramo de rosas rojas con gypsophila acompañado de una rosa de cristal en caja de regalo. Un obsequio romántico que combina lo natural con un recuerdo para siempre.",
+        description: "Ramo de rosas rojas con gypsophila en envoltura kraft, acompañado de una rosa de cristal en caja de regalo. Un obsequio romántico con un recuerdo para siempre.",
         categories: ["rosas-rojas", "cajas", "precio-bajo"]
     },
     {
         id: 25,
-        name: "Caja Corazón de Rosas y Peluche",
+        name: "Corazón de 50 Rosas y Peluche",
         price: 150000,
         image: "assets/foto25.webp",
-        description: "Espectacular caja en forma de corazón colmada de rosas rojas, acompañada de un tierno peluche. Una declaración de amor a lo grande.",
+        description: "Espectacular corazón colmado de 50 rosas rojas, acompañado de un tierno peluche. Una declaración de amor a lo grande.",
         categories: ["cajas", "rosas-rojas", "precio-alto"]
     },
     {
         id: 26,
-        name: "Corazón de Rosas con Globo, Peluche y Chocolates",
+        name: "Rosas y Frutillas con Chocolate",
         price: 200000,
         image: "assets/foto26.webp",
-        description: "Impresionante corazón de rosas rojas con globo 'love', peluche y una caja de chocolates. El regalo más completo para sorprender con todo el amor.",
+        description: "Impresionante corazón de rosas rojas con globo 'love', peluche y una caja de frutillas bañadas en chocolate. El regalo más completo para sorprender con todo el amor.",
         categories: ["cajas", "rosas-rojas", "chocolates", "precio-alto"]
     },
     {
         id: 27,
-        name: "Caja Corazón con Rosas, Vino y Ferrero",
+        name: "Rosas, Vino y Ferrero",
         price: 68750,
         image: "assets/foto27.webp",
-        description: "Elegante caja corazón con rosas rojas, una botella de vino y chocolates Ferrero Rocher, decorada con mariposas. Un regalo sofisticado para celebrar por lo alto.",
+        description: "Elegante corazón con rosas rojas, una botella de vino y chocolates Ferrero Rocher, decorado con mariposas doradas. Un regalo sofisticado para celebrar por lo alto.",
         categories: ["cajas", "rosas-rojas", "chocolates", "precio-medio"]
     },
     {
         id: 28,
-        name: "Caja de Rosas Rojas",
+        name: "Rosas",
         price: 71250,
         image: "assets/foto28.webp",
         description: "Refinada caja cilíndrica con rosas rojas, gypsophila y detalles dorados. Una presentación moderna y elegante para un regalo inolvidable.",
@@ -348,7 +348,7 @@ const products = [
     },
     {
         id: 29,
-        name: "Ramo Mix de Lirios y Gerberas",
+        name: "Mix de Lirios y Gerberas",
         price: 25000,
         image: "assets/foto29.webp",
         description: "Vistoso ramo con lirios, gerberas y claveles en tonos naranja, fucsia y blanco, con envoltura clara. Frescura y color para alegrar cualquier momento.",
@@ -356,19 +356,19 @@ const products = [
     },
     {
         id: 30,
-        name: "Arreglo Fúnebre en Pedestal",
+        name: "Corona Fúnebre",
         price: 93750,
         image: "assets/foto30.webp",
-        description: "Sobrio arreglo fúnebre en pedestal con flores blancas y cinta conmemorativa. Una forma respetuosa y elegante de expresar condolencias y acompañar en el adiós.",
+        description: "Sobria corona fúnebre en pedestal con flores blancas y cinta conmemorativa. Una forma respetuosa y elegante de expresar condolencias y acompañar en el adiós.",
         categories: ["mix", "precio-alto"]
     },
     {
         id: 31,
-        name: "Caja de Pompones Rosados",
+        name: "Corona de Maule",
         price: 60000,
         image: "assets/foto31.webp",
-        description: "Encantadora caja con pompones rosados y blancos y detalle de perlas. Un arreglo tierno y luminoso para regalar sin necesidad de un motivo especial.",
-        categories: ["cajas", "precio-medio"]
+        description: "Encantadora corona de maules rosados y blancos con detalle de perlas. Un arreglo tierno y luminoso, ideal para regalar o acompañar con respeto.",
+        categories: ["cajas", "mix", "precio-medio"]
     },
     {
         id: 32,
@@ -383,15 +383,15 @@ const products = [
         name: "Ramo de Rosas Variadas",
         price: 65000,
         image: "assets/foto33.webp",
-        description: "Romántico ramo de rosas en tonos rosa, rojo y crema con claveles, en envoltura rosada. Perfecto para decir 'te quiero' a quien más amas.",
+        description: "Romántico ramo de rosas en tonos pink, rojo y crema con claveles, en envoltura rosada. Perfecto para decir 'te quiero' a quien más amas.",
         categories: ["rosas-rosadas", "rosas-rojas", "mix", "precio-medio"]
     },
     {
         id: 34,
-        name: "Rosas Rojas con Gypsophila",
+        name: "12 Rosas",
         price: 45000,
         image: "assets/foto34.webp",
-        description: "Clásico ramo de rosas rojas con gypsophila, en envoltura negra con lazo dorado. Elegancia y pasión para un detalle siempre acertado.",
+        description: "Clásico ramo de doce rosas rojas con gypsophila, en envoltura negra con lazo dorado. Elegancia y pasión para un detalle siempre acertado.",
         categories: ["rosas-rojas", "precio-medio"]
     },
     {
@@ -404,82 +404,82 @@ const products = [
     },
     {
         id: 36,
-        name: "Caja de Rosas y Ferrero",
+        name: "Corazón de Rosas y Ferrero",
         price: 97500,
         image: "assets/foto36.webp",
-        description: "Lujosa caja con rosas rojas y chocolates Ferrero Rocher, rematada con una mariposa dorada. Un regalo abundante y elegante para sorprender.",
+        description: "Lujoso corazón con rosas rojas y chocolates Ferrero Rocher, rematado con una mariposa dorada. Un regalo abundante y elegante para sorprender.",
         categories: ["cajas", "rosas-rojas", "chocolates", "precio-alto"]
     },
     {
         id: 37,
-        name: "Ramo de Graduación con Fresas y Peluche",
+        name: "Rosas, Flores y Chocolates",
         price: 30000,
         image: "assets/foto37.webp",
-        description: "Ramo de astromelias con fresas cubiertas de chocolate y un peluche graduado, en envoltura rosada. El regalo ideal para celebrar ese gran logro.",
+        description: "Ramo de flores con frutillas cubiertas de chocolate y un peluche graduado, en envoltura rosada. El regalo ideal para celebrar ese gran logro.",
         categories: ["mix", "chocolates", "precio-bajo"]
     },
     {
         id: 38,
-        name: "Girasoles y Margaritas Silvestres",
+        name: "Girasoles y Frutillas con Chocolate",
         price: 30000,
         image: "assets/foto38.webp",
-        description: "Ramo campestre de girasoles, margaritas blancas y eucalipto, en envoltura estilo periódico. Frescura natural para transmitir buena energía.",
-        categories: ["girasoles", "precio-bajo"]
+        description: "Ramo campestre de girasoles y maules blancos con frutillas bañadas en chocolate blanco, en envoltura estilo periódico. Frescura y dulzura en un mismo detalle.",
+        categories: ["girasoles", "chocolates", "precio-bajo"]
     },
     {
         id: 39,
-        name: "Rosas Azules y Fresas con Chocolate",
+        name: "Rosas Azules y Frutillas con Chocolate",
         price: 32500,
         image: "assets/foto39.webp",
-        description: "Original ramo de rosas azules con fresas bañadas en chocolate y gypsophila, en envoltura lila. Un detalle distinto, dulce y muy llamativo.",
+        description: "Original ramo de rosas azules con frutillas bañadas en chocolate y gypsophila, en envoltura lila. Un detalle distinto, dulce y muy llamativo.",
         categories: ["mix", "chocolates", "precio-bajo"]
     },
     {
         id: 40,
-        name: "Caja Corazón de Ferrero y Rosas",
+        name: "Corazón de Rosas y Ferrero",
         price: 42500,
         image: "assets/foto40.webp",
-        description: "Caja en forma de corazón que combina chocolates Ferrero Rocher con rosas rojas y blancas. Dulzura y romance en un regalo irresistible.",
+        description: "Corazón que combina chocolates Ferrero Rocher con rosas rojas y blancas. Dulzura y romance en un regalo irresistible.",
         categories: ["cajas", "rosas-rojas", "chocolates", "precio-bajo"]
     },
     {
         id: 41,
-        name: "Ramo Mix Rojo con Lirios y Gerberas",
+        name: "Mix de Flores con Girasoles",
         price: 56250,
         image: "assets/foto41.webp",
-        description: "Exuberante ramo en tonos rojos con lirios, gerberas, gladiolos y rosas, en envoltura neutra con lazo. Una composición intensa y llena de vida.",
-        categories: ["mix", "rosas-rojas", "precio-medio"]
+        description: "Exuberante mix de flores en tonos rojos con lirios, gladiolos, gerberas y rosas, en envoltura neutra con lazo. Una composición intensa y llena de vida.",
+        categories: ["mix", "girasoles", "rosas-rojas", "precio-medio"]
     },
     {
         id: 42,
-        name: "Rosas Rojas y Bombones",
+        name: "12 Rosas y Bombones",
         price: 57500,
         image: "assets/foto42.webp",
-        description: "Ramo de rosas rojas acompañado de una caja de bombones. El dúo perfecto entre romanticismo y dulzura para conquistar.",
+        description: "Ramo de doce rosas rojas acompañado de una caja de bombones. El dúo perfecto entre romanticismo y dulzura para conquistar.",
         categories: ["rosas-rojas", "chocolates", "precio-medio"]
     },
     {
         id: 43,
-        name: "Ramo de Tulipanes y Rosas",
+        name: "Rosas y Tulipanes",
         price: 32500,
         image: "assets/foto43.webp",
-        description: "Ramo primaveral con tulipanes amarillos y rosados, una rosa roja y gypsophila, en envoltura rosada. Color y frescura en una mezcla encantadora.",
-        categories: ["tulipanes", "mix", "precio-bajo"]
+        description: "Ramo primaveral con tulipanes amarillos y rosados, rosas rojas y gypsophila, en envoltura rosada. Color y frescura en una mezcla encantadora.",
+        categories: ["tulipanes", "rosas-rojas", "mix", "precio-bajo"]
     },
     {
         id: 44,
-        name: "Rosas Rosadas y Rojas",
+        name: "Ramo de Rosas Combinadas",
         price: 25000,
         image: "assets/foto44.webp",
-        description: "Sencillo y elegante ramo de rosas rosadas y rojas en envoltura color crema con lazo natural. Un clásico romántico para cualquier ocasión.",
-        categories: ["rosas-rosadas", "rosas-rojas", "precio-bajo"]
+        description: "Elegante ramo de rosas combinadas en tonos pink y rojo, con envoltura color crema y lazo natural. Un clásico romántico para cualquier ocasión.",
+        categories: ["rosas-rojas", "rosas-rosadas", "precio-bajo"]
     },
     {
         id: 45,
-        name: "Ramo Mix de Gerberas y Lirios",
+        name: "Mix Floral",
         price: 25000,
         image: "assets/foto45.webp",
-        description: "Alegre ramo con gerberas, lirios y claveles en tonos fucsia, blanco y naranja, con envoltura suave. Frescura y color para regalar una sonrisa.",
+        description: "Alegre mix floral con gerberas, lirios y claveles en tonos fucsia, blanco y naranja, con envoltura suave. Frescura y color para regalar una sonrisa.",
         categories: ["mix", "precio-bajo"]
     },
     {
