@@ -1,7 +1,7 @@
 const products = [
     {
         id: 1,
-        name: "Rosas y Tulipanes",
+        name: "Acierto Seguro – Rosas Rojas y Tulipanes Rosados",
         price: 40000,
         image: "assets/foto1.webp",
         description: "Encantador ramo que combina rosas rojas y tulipanes rosados entre gypsophila, en envoltura color crema con lazo. Un detalle romántico y delicado para sorprender.",
@@ -9,7 +9,7 @@ const products = [
     },
     {
         id: 2,
-        name: "Girasoles y Rosas",
+        name: "Le Cambias el Día – Girasoles y Rosas Rojas",
         price: 22500,
         image: "assets/foto2.webp",
         description: "Alegre ramo de girasoles y rosas rojas rodeados de una nube de gypsophila, en envoltura negra con filo dorado. Color y frescura para iluminar el día.",
@@ -17,7 +17,7 @@ const products = [
     },
     {
         id: 3,
-        name: "Tulipanes",
+        name: "Demuestras Buen Gusto – Ramo de Tulipanes Rosados",
         price: 30000,
         image: "assets/foto3.webp",
         description: "Ramo de tulipanes rosados con follaje fresco, en suave envoltura rosada. Elegancia y ternura en una de las flores más queridas de la temporada.",
@@ -25,7 +25,7 @@ const products = [
     },
     {
         id: 4,
-        name: "12 Rosas, Gypsophila y Ferrero",
+        name: "La Jugada Infalible – 12 Rosas Rojas con Ferrero Rocher",
         price: 60000,
         image: "assets/foto4.webp",
         description: "Doce rosas rojas con gypsophila en envoltura negra y dorada, acompañadas de una caja de chocolates Ferrero Rocher. El clásico romántico infalible.",
@@ -33,7 +33,7 @@ const products = [
     },
     {
         id: 5,
-        name: "Flores de Temporada",
+        name: "Porque Sí – Ramo de Flores de Temporada",
         price: 25000,
         image: "assets/foto5.webp",
         description: "Colorida selección de flores de temporada con lirios, claveles, gerberas y astromelias en tonos rosa y fucsia. Frescura del día para cualquier ocasión.",
@@ -41,7 +41,7 @@ const products = [
     },
     {
         id: 6,
-        name: "Rosas Azules",
+        name: "Nadie Más se la Regala – Ramo de Rosas Azules",
         price: 49375,
         image: "assets/foto6.webp",
         description: "Espectacular ramo de rosas azules con una rosa blanca al centro y gypsophila, en envoltura negra con filo dorado. Un regalo original y sofisticado que no pasa desapercibido.",
@@ -49,7 +49,7 @@ const products = [
     },
     {
         id: 7,
-        name: "Rosas Pink y Maules",
+        name: "Ternura que se Nota – Rosas Pink y Maules con Perlas",
         price: 60000,
         image: "assets/foto7.webp",
         description: "Tierno ramo redondo de rosas pink y maules blancos, con envoltura rosada y detalle de perlas. Delicadeza y romanticismo en cada detalle.",
@@ -57,7 +57,7 @@ const products = [
     },
     {
         id: 8,
-        name: "Mix de Flores",
+        name: "Llegas a lo Grande – Mix de Rosas, Girasoles y Gerberas",
         price: 60000,
         image: "assets/foto8.webp",
         description: "Vibrante mezcla de rosas, girasoles, gerberas y flores de temporada en múltiples colores, con envoltura blanca y dorada. Alegría pura en una composición generosa.",
@@ -65,7 +65,7 @@ const products = [
     },
     {
         id: 9,
-        name: "Ramo Pink",
+        name: "Lo que te Cuesta Decir – Ramo Pink de Rosas y Claveles",
         price: 58750,
         image: "assets/foto9.webp",
         description: "Suave ramo en tonos pink con rosas y claveles, envoltura rosada y tarjeta. Una combinación romántica y elegante para expresar cariño.",
@@ -73,7 +73,7 @@ const products = [
     },
     {
         id: 10,
-        name: "Girasoles",
+        name: "Buena Vibra Inmediata – Girasoles con Maules y Eucalipto",
         price: 20000,
         image: "assets/foto10.webp",
         description: "Fresco ramo de girasoles con maules blancos, eucalipto y gypsophila. Luz y energía para alegrar cualquier espacio.",
@@ -81,7 +81,7 @@ const products = [
     },
     {
         id: 11,
-        name: "Rosas y Letra Inicial en Gypsophila",
+        name: "Solo para Ella – Rosas Rojas con su Inicial en Gypsophila",
         price: 81250,
         image: "assets/foto11.webp",
         description: "Ramo de rosas rojas con la letra inicial elaborada en gypsophila blanca, en envoltura negra y dorada. Un detalle personalizado y muy especial para sorprender.",
@@ -89,7 +89,7 @@ const products = [
     },
     {
         id: 12,
-        name: "Girasoles, Rosas y Gerberas",
+        name: "Le Alegras la Semana – Girasoles, Rosas Pink y Gerberas",
         price: 47500,
         image: "assets/foto12.webp",
         description: "Radiante ramo de girasoles, rosas pink y gerberas con botones amarillos, en envoltura blanca. Una mezcla llena de color y buena energía.",
@@ -97,7 +97,7 @@ const products = [
     },
     {
         id: 13,
-        name: "Rosas y Gypsophila",
+        name: "Romance Directo – Rosas Rojas con Gypsophila",
         price: 33750,
         image: "assets/foto13.webp",
         description: "Elegante ramo de rosas rojas rodeadas de una nube de gypsophila, en envoltura negra. Romanticismo clásico con una presentación impecable.",
@@ -105,7 +105,7 @@ const products = [
     },
     {
         id: 14,
-        name: "Tulipanes",
+        name: "Elegancia que Impone – Ramo Abundante de Tulipanes Rosados",
         price: 62500,
         image: "assets/foto14.webp",
         description: "Generoso ramo de tulipanes rosados en envoltura color crema y rosa. La delicadeza y distinción de los tulipanes para un regalo memorable.",
@@ -113,7 +113,7 @@ const products = [
     },
     {
         id: 15,
-        name: "Corazón de Rosas y Chocolate",
+        name: "Para Consentirla en Serio – Corazón de Rosas y Frutillas con Chocolate",
         price: 58750,
         image: "assets/foto15.webp",
         description: "Exquisito corazón que combina rosas blancas y rojas con frutillas y frutos bañados en chocolate y detalles dorados. Un regalo delicioso y sofisticado para consentir.",
@@ -121,7 +121,7 @@ const products = [
     },
     {
         id: 16,
-        name: "Girasoles",
+        name: "Pura Energía – Ramo de Girasoles",
         price: 47500,
         image: "assets/foto16.webp",
         description: "Ramo de girasoles frescos con follaje, en envoltura blanca y dorada. Un clásico luminoso que transmite alegría y buenos deseos.",
@@ -129,7 +129,7 @@ const products = [
     },
     {
         id: 17,
-        name: "Rosas y Claveles",
+        name: "La Sorprendes con Detalle – Rosas y Claveles Pastel con Tarjeta",
         price: 65000,
         image: "assets/foto17.webp",
         description: "Romántico ramo de rosas y claveles en delicados tonos pastel, con envoltura rosada y tarjeta. Suavidad y elegancia para una ocasión especial.",
@@ -137,7 +137,7 @@ const products = [
     },
     {
         id: 18,
-        name: "Rosas y Chocolates",
+        name: "Para Quedar como Rey – Rosas Rojas y Cúpula de Frutillas con Chocolate",
         price: 93750,
         image: "assets/foto18.webp",
         description: "Imponente arreglo de rosas rojas que enmarcan una cúpula de frutillas cubiertas de chocolate. La combinación perfecta entre flores y dulzura para sorprender en grande.",
@@ -145,7 +145,7 @@ const products = [
     },
     {
         id: 19,
-        name: "Girasoles y Rosas Rojas",
+        name: "Fuerza y Pasión – Girasoles y Rosas Rojas",
         price: 27500,
         image: "assets/foto19.webp",
         description: "Ramo que une girasoles y rosas rojas con gypsophila, en envoltura negra y dorada. El equilibrio ideal entre fuerza, alegría y romanticismo.",
@@ -153,7 +153,7 @@ const products = [
     },
     {
         id: 20,
-        name: "Ramo de 12 Rosas Rosado",
+        name: "Doce Veces Sí – Ramo de 12 Rosas Rosadas",
         price: 60000,
         image: "assets/foto20.webp",
         description: "Hermoso ramo de doce rosas rosadas con gypsophila, en envoltura kraft y rosa con lazo. Ternura y elegancia en un detalle siempre acertado.",
@@ -161,7 +161,7 @@ const products = [
     },
     {
         id: 21,
-        name: "Rosas",
+        name: "Distinto a lo de Siempre – Rosas Durazno con Eucalipto",
         price: 52500,
         image: "assets/foto21.webp",
         description: "Delicado ramo de rosas en tono durazno con eucalipto y gypsophila, en envoltura cálida. Una propuesta natural y elegante para enamorar.",
@@ -169,7 +169,7 @@ const products = [
     },
     {
         id: 22,
-        name: "Ramo San Valentín con Rosas y Frutillas",
+        name: "San Valentín Resuelto – Rosas Rojas y Frutillas con Chocolate",
         price: 47500,
         image: "assets/foto22.webp",
         description: "Ramo de rosas rojas y astromelias blancas con cinta de 'Feliz San Valentín', acompañado de frutillas con chocolate. El regalo perfecto para el día del amor.",
@@ -177,7 +177,7 @@ const products = [
     },
     {
         id: 23,
-        name: "Rosas y Chocolates",
+        name: "Ganas por Partida Doble – Rosas Rojas en Cascada y Chocolates",
         price: 40000,
         image: "assets/foto23.webp",
         description: "Estilizado ramo de rosas rojas dispuestas en cascada con gypsophila, en envoltura negra, acompañado de una caja de chocolates. Elegancia y dulzura en un solo detalle.",
@@ -185,7 +185,7 @@ const products = [
     },
     {
         id: 24,
-        name: "Rosas y Gypsophila",
+        name: "Para que te Recuerde Siempre – Rosas Rojas con Rosa de Cristal",
         price: 43750,
         image: "assets/foto24.webp",
         description: "Ramo de rosas rojas con gypsophila en envoltura kraft, acompañado de una rosa de cristal en caja de regalo. Un obsequio romántico con un recuerdo para siempre.",
@@ -193,7 +193,7 @@ const products = [
     },
     {
         id: 25,
-        name: "Corazón de 50 Rosas y Peluche",
+        name: "Que Todos se Enteren – Corazón de 50 Rosas Rojas y Peluche",
         price: 150000,
         image: "assets/foto25.webp",
         description: "Espectacular corazón colmado de 50 rosas rojas, acompañado de un tierno peluche. Una declaración de amor a lo grande.",
@@ -201,7 +201,7 @@ const products = [
     },
     {
         id: 26,
-        name: "Rosas y Frutillas con Chocolate",
+        name: "El Regalo Definitivo – Corazón de Rosas, Globo, Peluche y Frutillas con Chocolate",
         price: 200000,
         image: "assets/foto26.webp",
         description: "Impresionante corazón de rosas rojas con globo 'love', peluche y una caja de frutillas bañadas en chocolate. El regalo más completo para sorprender con todo el amor.",
@@ -209,7 +209,7 @@ const products = [
     },
     {
         id: 27,
-        name: "Rosas, Vino y Ferrero",
+        name: "Plan para Dos – Corazón de Rosas, Vino y Ferrero Rocher",
         price: 68750,
         image: "assets/foto27.webp",
         description: "Elegante corazón con rosas rojas, una botella de vino y chocolates Ferrero Rocher, decorado con mariposas doradas. Un regalo sofisticado para celebrar por lo alto.",
@@ -217,7 +217,7 @@ const products = [
     },
     {
         id: 28,
-        name: "Rosas",
+        name: "Clase Pura – Rosas Rojas en Caja Cilíndrica",
         price: 71250,
         image: "assets/foto28.webp",
         description: "Refinada caja cilíndrica con rosas rojas, gypsophila y detalles dorados. Una presentación moderna y elegante para un regalo inolvidable.",
@@ -225,7 +225,7 @@ const products = [
     },
     {
         id: 29,
-        name: "Mix de Lirios y Gerberas",
+        name: "Le Sacas una Sonrisa – Mix de Lirios, Gerberas y Claveles",
         price: 25000,
         image: "assets/foto29.webp",
         description: "Vistoso ramo con lirios, gerberas y claveles en tonos naranja, fucsia y blanco, con envoltura clara. Frescura y color para alegrar cualquier momento.",
@@ -233,7 +233,7 @@ const products = [
     },
     {
         id: 30,
-        name: "Corona Fúnebre",
+        name: "Presencia y Respeto – Corona Fúnebre en Pedestal",
         price: 93750,
         image: "assets/foto30.webp",
         description: "Sobria corona fúnebre en pedestal con flores blancas y cinta conmemorativa. Una forma respetuosa y elegante de expresar condolencias y acompañar en el adiós.",
@@ -241,7 +241,7 @@ const products = [
     },
     {
         id: 31,
-        name: "Corona de Maule",
+        name: "Con Cariño y Respeto – Corona de Maules Rosados y Blancos",
         price: 60000,
         image: "assets/foto31.webp",
         description: "Encantadora corona de maules rosados y blancos con detalle de perlas. Un arreglo tierno y luminoso, ideal para regalar o acompañar con respeto.",
@@ -249,7 +249,7 @@ const products = [
     },
     {
         id: 32,
-        name: "Ramo de 50 Rosas Rojas",
+        name: "Sin Competencia – Ramo de 50 Rosas Rojas",
         price: 137500,
         image: "assets/foto32.webp",
         description: "Imponente ramo con medio centenar de rosas rojas en envoltura kraft con lazo. La máxima expresión del amor para una ocasión que merece lo mejor.",
@@ -257,7 +257,7 @@ const products = [
     },
     {
         id: 33,
-        name: "Ramo de Rosas Variadas",
+        name: "Te Quiero sin Rodeos – Ramo de Rosas Variadas",
         price: 65000,
         image: "assets/foto33.webp",
         description: "Romántico ramo de rosas en tonos pink, rojo y crema con claveles, en envoltura rosada. Perfecto para decir 'te quiero' a quien más amas.",
@@ -265,7 +265,7 @@ const products = [
     },
     {
         id: 34,
-        name: "12 Rosas",
+        name: "Doce Razones – 12 Rosas Rojas con Lazo Dorado",
         price: 45000,
         image: "assets/foto34.webp",
         description: "Clásico ramo de doce rosas rojas con gypsophila, en envoltura negra con lazo dorado. Elegancia y pasión para un detalle siempre acertado.",
@@ -273,7 +273,7 @@ const products = [
     },
     {
         id: 35,
-        name: "Rosas Rojas y Girasol",
+        name: "Pasión con Chispa – Rosas Rojas y Girasol",
         price: 37500,
         image: "assets/foto35.webp",
         description: "Ramo de rosas rojas coronado por un girasol y gypsophila, en envoltura rosada. La mezcla ideal entre pasión y alegría.",
@@ -281,7 +281,7 @@ const products = [
     },
     {
         id: 36,
-        name: "Corazón de Rosas y Ferrero",
+        name: "Lujo que Habla por Ti – Corazón de Rosas Rojas y Ferrero Rocher",
         price: 97500,
         image: "assets/foto36.webp",
         description: "Lujoso corazón con rosas rojas y chocolates Ferrero Rocher, rematado con una mariposa dorada. Un regalo abundante y elegante para sorprender.",
@@ -289,7 +289,7 @@ const products = [
     },
     {
         id: 37,
-        name: "Rosas, Flores y Chocolates",
+        name: "Orgullo Total – Ramo de Grado con Frutillas y Peluche",
         price: 30000,
         image: "assets/foto37.webp",
         description: "Ramo de flores con frutillas cubiertas de chocolate y un peluche graduado, en envoltura rosada. El regalo ideal para celebrar ese gran logro.",
@@ -297,7 +297,7 @@ const products = [
     },
     {
         id: 38,
-        name: "Girasoles y Frutillas con Chocolate",
+        name: "Sorpresa con Sabor – Girasoles y Frutillas con Chocolate Blanco",
         price: 30000,
         image: "assets/foto38.webp",
         description: "Ramo campestre de girasoles y maules blancos con frutillas bañadas en chocolate blanco, en envoltura estilo periódico. Frescura y dulzura en un mismo detalle.",
@@ -305,7 +305,7 @@ const products = [
     },
     {
         id: 39,
-        name: "Rosas Azules y Frutillas con Chocolate",
+        name: "Se Roba las Miradas – Rosas Azules y Frutillas con Chocolate",
         price: 32500,
         image: "assets/foto39.webp",
         description: "Original ramo de rosas azules con frutillas bañadas en chocolate y gypsophila, en envoltura lila. Un detalle distinto, dulce y muy llamativo.",
@@ -313,7 +313,7 @@ const products = [
     },
     {
         id: 40,
-        name: "Corazón de Rosas y Ferrero",
+        name: "Irresistible – Corazón de Ferrero Rocher y Rosas",
         price: 42500,
         image: "assets/foto40.webp",
         description: "Corazón que combina chocolates Ferrero Rocher con rosas rojas y blancas. Dulzura y romance en un regalo irresistible.",
@@ -321,7 +321,7 @@ const products = [
     },
     {
         id: 41,
-        name: "Mix de Flores con Girasoles",
+        name: "Intensidad Pura – Mix Floral en Tonos Rojos",
         price: 56250,
         image: "assets/foto41.webp",
         description: "Exuberante mix de flores en tonos rojos con lirios, gladiolos, gerberas y rosas, en envoltura neutra con lazo. Una composición intensa y llena de vida.",
@@ -329,7 +329,7 @@ const products = [
     },
     {
         id: 42,
-        name: "12 Rosas y Bombones",
+        name: "Para Conquistarla – 12 Rosas Rojas y Bombones",
         price: 57500,
         image: "assets/foto42.webp",
         description: "Ramo de doce rosas rojas acompañado de una caja de bombones. El dúo perfecto entre romanticismo y dulzura para conquistar.",
@@ -337,7 +337,7 @@ const products = [
     },
     {
         id: 43,
-        name: "Rosas y Tulipanes",
+        name: "Primavera en sus Manos – Tulipanes y Rosas Rojas",
         price: 32500,
         image: "assets/foto43.webp",
         description: "Ramo primaveral con tulipanes amarillos y rosados, rosas rojas y gypsophila, en envoltura rosada. Color y frescura en una mezcla encantadora.",
@@ -345,7 +345,7 @@ const products = [
     },
     {
         id: 44,
-        name: "Ramo de Rosas Combinadas",
+        name: "Detalle sin Excusas – Ramo de Rosas Pink y Rojas",
         price: 25000,
         image: "assets/foto44.webp",
         description: "Elegante ramo de rosas combinadas en tonos pink y rojo, con envoltura color crema y lazo natural. Un clásico romántico para cualquier ocasión.",
@@ -353,7 +353,7 @@ const products = [
     },
     {
         id: 45,
-        name: "Mix Floral",
+        name: "Le Subes el Ánimo – Mix de Gerberas, Lirios y Claveles",
         price: 25000,
         image: "assets/foto45.webp",
         description: "Alegre mix floral con gerberas, lirios y claveles en tonos fucsia, blanco y naranja, con envoltura suave. Frescura y color para regalar una sonrisa.",
@@ -361,7 +361,7 @@ const products = [
     },
     {
         id: 46,
-        name: "Rosas Rojas y Rosadas",
+        name: "Lo Dice Todo – Rosas Rojas y Rosadas",
         price: 73750,
         image: "assets/foto46.webp",
         description: "Romántico ramo que reúne rosas rojas y rosadas en envoltura color crema. La combinación perfecta entre pasión y ternura para una sorpresa inolvidable.",
